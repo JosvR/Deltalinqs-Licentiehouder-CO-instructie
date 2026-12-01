@@ -19,17 +19,24 @@
   ],
   "questions": [
     {
-      "type": "single",
-      "prompt": "Welke situatie kan koolmonoxide opleveren?",
+      "type": "multi",
+      "prompt": "Welke eigenschappen en gevaren horen bij CO? Vink alle juiste uitspraken aan.",
       "options": [
-        "Een elektrische motor draait zonder verbrandingsproces.",
-        "Een dieselgenerator draait in een slecht geventileerde loods.",
-        "Een persluchtleiding wordt drukloos gemaakt."
+        "De stof zelf is brandbaar.",
+        "Het gas of de damp kan met lucht een explosief mengsel vormen.",
+        "De stof heeft een geur die mensen soms kunnen waarnemen.",
+        "De stof kan door inademing in je lichaam komen.",
+        "De stof kan bij huidcontact in relevante mate via de huid in je lichaam komen.",
+        "De stof kan diepe chemische brandwonden veroorzaken waarbij de pijn pas uren later begint.",
+        "De stof bindt aan hemoglobine en belemmert zo het zuurstoftransport in het bloed."
       ],
       "correct": [
-        1
+        0,
+        1,
+        3,
+        6
       ],
-      "feedback": "Bij onvolledige verbranding kan CO ontstaan. In een slecht geventileerde ruimte kunnen uitlaatgassen zich ophopen.",
+      "feedback": "CO is brandbaar en kan met lucht een explosief mengsel vormen. Het is geurloos en komt bij blootstelling op het werk via inademing in je lichaam. CO bindt aan hemoglobine, waardoor je bloed minder zuurstof kan vervoeren.",
       "id": 1,
       "level": "Basis"
     },
@@ -52,16 +59,16 @@
     },
     {
       "type": "single",
-      "prompt": "Hoe waarschuwt de geur van CO je?",
+      "prompt": "Welke situatie kan koolmonoxide opleveren?",
       "options": [
-        "CO ruikt naar uitlaatgas.",
-        "CO ruikt pas sterk als het gevaarlijk wordt.",
-        "CO heeft zelf geen geur."
+        "Een elektrische motor draait zonder verbrandingsproces.",
+        "Een dieselgenerator draait in een slecht geventileerde loods.",
+        "Een persluchtleiding wordt drukloos gemaakt."
       ],
       "correct": [
-        2
+        1
       ],
-      "feedback": "De geur van andere stoffen in uitlaatgas zegt niets over de aanwezige hoeveelheid CO. Gebruik de voorgeschreven CO-detectie.",
+      "feedback": "Bij onvolledige verbranding kan CO ontstaan. In een slecht geventileerde ruimte kunnen uitlaatgassen zich ophopen.",
       "id": 3,
       "level": "Basis"
     },

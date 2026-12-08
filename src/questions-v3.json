@@ -1,0 +1,133 @@
+[
+  {
+    "type": "multi",
+    "prompt": "Welke eigenschappen en gevaren horen bij CO? Vink alle juiste uitspraken aan.",
+    "options": [
+      "De stof zelf is brandbaar.",
+      "Kan met lucht een explosief mengsel vormen.",
+      "Je kunt de stof soms ruiken.",
+      "Kan door inademing in je lichaam komen.",
+      "Kan in gevaarlijke hoeveelheden via de huid worden opgenomen.",
+      "Kan diepe brandwonden veroorzaken waarbij de pijn pas uren later begint.",
+      "Bindt aan hemoglobine, waardoor het bloed minder zuurstof naar de organen kan vervoeren."
+    ],
+    "correct": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "feedback": "CO is brandbaar en kan met lucht een explosief mengsel vormen. Het is geurloos en komt bij blootstelling op het werk via inademing in je lichaam. CO bindt aan hemoglobine, waardoor je bloed minder zuurstof kan vervoeren.",
+    "id": 1,
+    "level": "Basis"
+  },
+  {
+    "type": "multi",
+    "prompt": "Twee collega’s krijgen hoofdpijn en worden duizelig bij een draaiende brander. Je ruikt niets. Welke twee acties passen?",
+    "options": [
+      "Direct naar veilige lucht gaan.",
+      "In de loods bij de uitgang blijven totdat een collega met een CO-meter de oorzaak bevestigt.",
+      "Vanaf een veilige plek medische hulp inschakelen.",
+      "Eerst de brander op afstand stoppen en daarna pas de loods verlaten."
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "feedback": "Klachten bij meerdere mensen kunnen wijzen op blootstelling. Verlaat de gevarenzone direct en laat hulp inschakelen. CO is geurloos.",
+    "id": 2,
+    "level": "Verdieping"
+  },
+  {
+    "type": "single",
+    "prompt": "Welke situatie kan koolmonoxide opleveren?",
+    "options": [
+      "Een elektrische pomp draait bij het leegmaken van een tank met water.",
+      "Een dieselgenerator draait in een slecht geventileerde loods.",
+      "Een persluchtvat wordt via de daarvoor bestemde leiding drukloos gemaakt."
+    ],
+    "correct": [
+      1
+    ],
+    "feedback": "Bij onvolledige verbranding kan CO ontstaan. In een slecht geventileerde ruimte kunnen uitlaatgassen zich ophopen.",
+    "id": 3,
+    "level": "Basis"
+  },
+  {
+    "type": "single",
+    "prompt": "De zuurstofmeter geeft een normale waarde aan. Waarom kan CO toch gevaarlijk zijn?",
+    "options": [
+      "CO belemmert het zuurstoftransport in je bloed.",
+      "CO wordt pas gevaarlijk als het de zuurstof in de omgevingslucht zo ver verdringt dat de zuurstofmeter alarm geeft.",
+      "De zuurstofmeter geeft ook aan of er voldoende zuurstof in je bloed zit."
+    ],
+    "correct": [
+      0
+    ],
+    "feedback": "CO bindt aan hemoglobine. Daardoor kan het zuurstoftransport in je bloed afnemen terwijl er in de omgevingslucht een normale hoeveelheid zuurstof zit.",
+    "id": 4,
+    "level": "Verdieping"
+  },
+  {
+    "type": "single",
+    "prompt": "Welke meter waarschuwt specifiek voor CO in de lucht?",
+    "options": [
+      "Een meter die het explosiegevaar meet zonder CO-sensor.",
+      "Een detector met een CO-sensor.",
+      "Een zuurstofmeter zonder CO-sensor."
+    ],
+    "correct": [
+      1
+    ],
+    "feedback": "Gebruik de voorgeschreven detector met een werkende CO-sensor. Een explosiegevaar- of zuurstofmeting vervangt die niet.",
+    "id": 5,
+    "level": "Basis"
+  },
+  {
+    "type": "order",
+    "prompt": "Je persoonlijke CO-meter alarmeert. Er zijn geen slachtoffers in beeld. Zet de stappen in volgorde, vanaf het moment van alarm tot werkhervatting.",
+    "options": [
+      "Hervat het werk na vrijgave volgens de locatieprocedure.",
+      "Verlaat direct de zone met het voorgeschreven vluchtmiddel.",
+      "Meld het alarm op een veilige plek bij het aangewezen meldpunt."
+    ],
+    "correct": [
+      1,
+      2,
+      0
+    ],
+    "feedback": "Breng jezelf direct in veiligheid, meld het alarm en wacht op vrijgave. Gebruik de persoonlijke detector nooit om het lek op te sporen.",
+    "id": 6,
+    "level": "Verdieping"
+  },
+  {
+    "type": "single",
+    "prompt": "Wie gaat bij een CO-alarm de gevarenzone in voor redding?",
+    "options": [
+      "De collega die de installatie kent en de kortste route naar het slachtoffer weet.",
+      "Een medewerker die zijn persoonlijke vluchtmiddel heeft opgezet.",
+      "Getrainde en passend uitgeruste hulpverleners."
+    ],
+    "correct": [
+      2
+    ],
+    "feedback": "Een vluchtmiddel is bedoeld om te ontsnappen. Meld de exacte locatie en eventuele slachtoffers aan de hulpverleners.",
+    "id": 7,
+    "level": "Basis"
+  },
+  {
+    "type": "single",
+    "prompt": "In de instructie staat 20 ppm CO als wettelijke waarde over 8 uur. Wat betekent dat?",
+    "options": [
+      "Een tijdgewogen blootstellingsgrens over acht uur.",
+      "Bij een alarm op 20 ppm mag je doorwerken zolang je dienst niet langer dan acht uur duurt.",
+      "Iedere CO-meter moet op iedere locatie bij 20 ppm alarm geven."
+    ],
+    "correct": [
+      0
+    ],
+    "feedback": "20 ppm is de Nederlandse wettelijke 8-uursgrenswaarde. Dat is een tijdgewogen gemiddelde. Bij een alarm volg je direct de locatieprocedure.",
+    "id": 8,
+    "level": "Verdieping"
+  }
+]

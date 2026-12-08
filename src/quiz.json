@@ -28,15 +28,19 @@
         "Kan door inademing in je lichaam komen.",
         "Kan in gevaarlijke hoeveelheden via de huid worden opgenomen.",
         "Kan diepe brandwonden veroorzaken waarbij de pijn pas uren later begint.",
-        "Bindt aan hemoglobine, waardoor het bloed minder zuurstof naar de organen kan vervoeren."
+        "Bindt aan hemoglobine, waardoor het bloed minder zuurstof naar de organen kan vervoeren.",
+        "CO is zwaarder dan lucht.",
+        "CO is even zwaar als lucht.",
+        "CO is lichter dan lucht."
       ],
       "correct": [
         0,
         1,
         3,
-        6
+        6,
+        9
       ],
-      "feedback": "CO is brandbaar en kan met lucht een explosief mengsel vormen. Het is geurloos en komt bij blootstelling op het werk via inademing in je lichaam. CO bindt aan hemoglobine, waardoor je bloed minder zuurstof kan vervoeren.",
+      "feedback": "CO is brandbaar en kan met lucht een explosief mengsel vormen. Het is geurloos en komt bij blootstelling op het werk via inademing in je lichaam. CO bindt aan hemoglobine, waardoor je bloed minder zuurstof kan vervoeren. CO is iets lichter dan lucht. Bij lucht = 1 is de relatieve gasdichtheid 0,97. Het verschil is klein.",
       "id": 1,
       "level": "Basis"
     },
